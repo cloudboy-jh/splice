@@ -1,0 +1,12 @@
+{
+  "slug": "{{slug}}",
+  "output": { "width": 1920, "height": 1080, "fps": 60 },
+  "source": "raw/video.mp4",
+  "actions": "raw/actions.jsonl",
+  "beats": "raw/beats.json",
+  "music": { "file": "raw/music.wav", "start": 0, "offset": 0, "gain_db": -6, "fade_out": 1.2 },
+  "camera": { "stiffness": 200, "damping": 40, "mass": 2.25 },
+  "segments": [
+    { "in": 0, "out": 0, "speed": 1 }
+  ]
+}

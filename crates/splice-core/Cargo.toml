@@ -1,0 +1,16 @@
+[package]
+name = "splice-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+serde_path_to_error.workspace = true
+fast_image_resize = "6.2"
+tiny-skia = "0.11"
+ab_glyph = "0.2"
+image = { version = "0.25", default-features = false, features = ["png"] }
+rustfft = "6"
+hound = "3"
