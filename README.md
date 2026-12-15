@@ -1,5 +1,7 @@
 # splice
 
+![splice](assets/readme.jpeg)
+
 Demo videos from a timeline file, for agents. Rust + ffmpeg. No browser, no GUI timeline, no manual editing.
 
 You describe the take as `demo.json`; `splice` cuts, speeds, reverses, zooms, cards, captions, and mixes audio, then renders MP4.
